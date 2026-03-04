@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap');
+
+:root {
+  --primary-glow: #00b2ff;
+  --gold-glow: #ffd700;
+  --silver-glow: #c0c0c0;
+  --bronze-glow: #cd7f32;
+  --background-dark: #0a192f;
+  --card-background: #112240;
+  --text-primary: #ccd6f6;
+  --text-secondary: #8892b0;
+}
+
+.result-layout {
+  background-color: var(--background-dark) !important;
+  background-image: radial-gradient(circle at 15% 85%, rgba(0, 178, 255, 0.1) 0%, transparent 40%),
+                    radial-gradient(circle at 85% 15%, rgba(0, 178, 255, 0.05) 0%, transparent 40%);
+  min-height: 100vh;
+}
+
+.result-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 48px 24px !important;
+}
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.loading-text {
+  color: var(--text-secondary);
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.main-title {
+  text-align: center;
+  color: var(--text-primary) !important;
+  margin-bottom: 48px !important;
+  font-family: 'Noto Sans SC', sans-serif;
+  font-weight: 700 !important;
+  letter-spacing: 3px;
+  text-shadow: 0 0 10px rgba(0, 178, 255, 0.3);
+}
+
+.hero-section {
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.total-score-container, .rank-container {
+  background: var(--card-background);
+  padding: 32px;
+  border-radius: 16px;
+  border: 1px solid #233554;
+  transition: all 0.3s ease;
+}
+
+.total-score-container:hover, .rank-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0, 178, 255, 0.2);
+}
+
+.score-label, .rank-label {
+  color: var(--text-secondary);
+  font-size: 18px;
+  margin-bottom: 8px !important;
+}
+
+.score-value, .rank-value {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  color: var(--primary-glow);
+  line-height: 1;
+  text-shadow: 0 0 15px var(--primary-glow);
+}
+
+.rank-suffix {
+  font-size: 24px;
+  color: var(--text-secondary);
+  margin-left: 4px;
+}
+
+.rank-total {
+  font-size: 24px;
+  color: var(--text-secondary);
+}
+
+.card-container {
+  background-color: var(--card-background);
+  border: 1px solid #233554;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.card-title {
+  color: var(--text-primary) !important;
+  margin-bottom: 24px !important;
+  text-align: center;
+}
+
+.rank-list-corridor {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rank-item {
+  display: grid;
+  grid-template-columns: 60px 1fr 80px;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: #1a2c4a;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.rank-item:hover {
+  transform: scale(1.02);
+  border-color: var(--primary-glow);
+}
+
+.rank-item.user {
+  background-color: rgba(0, 178, 255, 0.15);
+  border-color: var(--primary-glow);
+  transform: scale(1.02);
+}
+
+.rank-position {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.rank-name {
+  font-size: 16px;
+  color: var(--text-primary);
+  text-align: left;
+}
+
+.rank-score {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-align: right;
+  font-family: 'Roboto Mono', monospace;
+}
+
+.rank-item.top-1 .rank-position, .rank-item.top-1 .rank-score {
+  color: var(--gold-glow);
+  text-shadow: 0 0 8px var(--gold-glow);
+}
+.rank-item.top-2 .rank-position, .rank-item.top-2 .rank-score {
+  color: var(--silver-glow);
+  text-shadow: 0 0 8px var(--silver-glow);
+}
+.rank-item.top-3 .rank-position, .rank-item.top-3 .rank-score {
+  color: var(--bronze-glow);
+  text-shadow: 0 0 8px var(--bronze-glow);
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 32px;
+}
+
+.qq-button {
+  background-color: transparent !important;
+  border-color: var(--primary-glow) !important;
+  color: var(--primary-glow) !important;
+}
+
+.qq-button:hover {
+  background-color: rgba(0, 178, 255, 0.1) !important;
+}
